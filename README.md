@@ -732,3 +732,10 @@ If you use EvoSkill in your research, please cite the [original paper](https://a
 ## License
 
 This project is licensed under the Apache 2.0 License - see the [LICENSE](LICENSE) file for details.
+
+
+## ⭐ Star History
+[![Star History Chart](https://api.star-history.com/svg?repos=KongHeeJeongt/EvoSkill&type=Date)](https://star-history.com/#KongHeeJeongt/EvoSkill&Date)
+## 📄 License
+![License-MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+[MIT](https://opensource.org/licenses/MIT)
