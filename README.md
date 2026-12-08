@@ -777,3 +777,26 @@ jobLauncher.run(cleanupJob, new JobParametersBuilder()
 
 ### Monitor
 `/actuator/batch-jobs` — job status, step progress, item counts.
+
+
+## Install on Kubernetes
+
+### Helm (simplest)
+```bash
+helm repo add repo https://charts.example.com
+helm repo update
+helm install my-EvoSkill repo/EvoSkill \
+  --set env.EvoSkill_JWT_SECRET=$(openssl rand -hex 32)
+```
+
+### kubectl (raw manifests)
+```bash
+kubectl apply -f k8s/namespace.yaml
+kubectl apply -f k8s/configmap.yaml
+kubectl create secret generic EvoSkill-secret --from-literal=jwt-secret=$(openssl rand -hex 32)
+kubectl apply -f k8s/deployment.yaml
+kubectl apply -f k8s/service.yaml
+kubectl apply -f k8s/ingress.yaml
+```
+
+Wait for rollout: `kubectl rollout status deploy/EvoSkill -n EvoSkill`
